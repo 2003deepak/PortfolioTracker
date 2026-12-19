@@ -3,14 +3,6 @@
 credentials/
 *.json
 
-# Database
-data/*.db
-data/*.db-shm
-data/*.db-wal
-
-# Exports (re-generated each run)
-exports/
-
 # Logs
 logs/
 
