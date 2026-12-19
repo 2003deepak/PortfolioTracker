@@ -98,7 +98,7 @@ def run_sync(
         current_sheet.sync_current_stock(current_entries)
     except Exception:
         logger.exception("Failed to write current_stock.")
-        return
+        raise
 
     logger.info(
         "=== Daily portfolio sync complete: %d open position(s), %d sold row(s) appended, "
